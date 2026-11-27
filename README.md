@@ -1,5 +1,7 @@
 # Human Brain First 🧠
 
+![Human Brain First — Delegate routine, not intelligence](4366c59d-0c02-4a1e-a93d-380f3ed14137.png)
+
 **Delegate routine, not intelligence.**
 
 A humorous AI agent skill with a serious purpose: critical thinking, intellectual independence and responsible automation.
