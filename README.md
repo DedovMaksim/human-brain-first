@@ -35,6 +35,12 @@ Example: "Use Human Brain First in coach mode to help me learn this algorithm."
 
 Навык не мешает полезной автоматизации, не навязывает обучение и не оценивает интеллект пользователя.
 
+## Documentation
+
+- [Usage examples / Примеры](EXAMPLES.md)
+- [Changelog](CHANGELOG.md)
+- [MIT License](LICENSE)
+
 ## Contributing
 
 Examples, translations and improvements are welcome. Keep the humor friendly and the user's autonomy intact.
