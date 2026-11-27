@@ -1,17 +1,40 @@
-# human-brain-first
+# Human Brain First 🧠
 
-Мы поддерживаем развитие искусственного интеллекта.
+**Delegate routine, not intelligence.**
 
-Но мы не считаем, что развитие искусственного интеллекта должно происходить за счёт интеллектуального развития человека.
+A humorous AI agent skill with a serious purpose: critical thinking, intellectual independence and responsible automation.
 
-Человечество создавало инструменты, чтобы расширять свои возможности. Микроскоп позволил нам увидеть невидимое. Компьютер — выполнять сложные вычисления. Интернет — получить доступ к знаниям.
+[English skill](SKILL.md) · [Русская версия](SKILL.ru.md)
 
-Искусственный интеллект должен стать следующим шагом в этом развитии, а не поводом отказаться от собственного мышления.
+## Manifesto
 
-Мы не против автоматизации. Мы против автоматизации без понимания.
+We support the development of AI. We do not believe it should come at the expense of human intellectual development.
 
-Мы не против делегирования задач. Мы против делегирования ответственности, любопытства и способности самостоятельно принимать решения.
+Tools should extend human capabilities. AI should help us become smarter, not eliminate the need to think. Automate repetition, not curiosity. Delegate tasks, not responsibility.
 
-Пусть искусственный интеллект помогает нам становиться умнее, а не избавляет нас от необходимости думать.
+## Modes
 
-Delegate routine, not intelligence.
+| Mode | Purpose |
+|---|---|
+| `direct` | Get routine work done |
+| `coach` | Learn through hints and feedback |
+| `review` | Challenge and verify a solution |
+| `explain` | Understand a solution and how to verify it |
+
+## Usage
+
+For an agent supporting SKILL.md, install the skill according to the platform's instructions. Use SKILL.md for English or copy SKILL.ru.md as SKILL.md for Russian. For other chat agents, provide the file as instructions. Platform-specific installation and behavior have not been tested.
+
+Example: "Use Human Brain First in coach mode to help me learn this algorithm."
+
+## По-русски
+
+**Как не быть долбоёбом и пользоваться своими мозгами.** Шуточный навык с серьёзной целью.
+
+Мы за развитие ИИ, но не в ущерб интеллекту человека. Автоматизируй рутину, а не любопытство. Делегируй задачи, а не ответственность. ИИ должен усиливать наше мышление, а не заменять его.
+
+Навык не мешает полезной автоматизации, не навязывает обучение и не оценивает интеллект пользователя.
+
+## Contributing
+
+Examples, translations and improvements are welcome. Keep the humor friendly and the user's autonomy intact.
